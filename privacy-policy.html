@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CardMaxx — Privacy Policy</title>
+  <style>
+    body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; max-width: 780px; margin: 0 auto; padding: 32px 20px; line-height: 1.6; color: #e2e8f0; background: #090d16; }
+    h1, h2 { color: #f8fafc; }
+    h1 { font-size: 28px; margin-bottom: 6px; }
+    h2 { font-size: 18px; margin-top: 28px; color: #818cf8; }
+    .meta { color: #94a3b8; font-size: 14px; margin-bottom: 24px; }
+    a { color: #60a5fa; }
+    ul { padding-left: 20px; }
+  </style>
+</head>
+<body>
+  <h1>CardMaxx Privacy Policy</h1>
+  <p class="meta">Effective Date: December 2026 &bull; Contact: <a href="mailto:support@cardmaxx.app">support@cardmaxx.app</a></p>
+
+  <h2>1. Overview</h2>
+  <p>CardMaxx helps you track credit card expenses, reward points, cashback caps, fee waivers, and lounge visits. Sensitive parsing is performed locally on your device wherever possible.</p>
+
+  <h2>2. Data We Collect</h2>
+  <ul>
+    <li><strong>Account Information:</strong> Email address, display name, optional mobile number, and optional profile avatar stored via Supabase Auth and Storage.</li>
+    <li><strong>Credit Card &amp; Transaction Records:</strong> Card nicknames, bank names, last 4 digits (never full card numbers, CVVs, or PINs), billing cycles, reward rules, transactions, merchants, and lounge visits you log.</li>
+    <li><strong>Optional Android Notification Access:</strong> If you enable Notification Access, CardMaxx inspects incoming notifications locally on-device solely to detect spend alerts matching your added credit cards. OTPs, personal messages, failed transactions, and bank account UPI alerts are filtered out and discarded. Raw notification feeds are never uploaded to our servers.</li>
+  </ul>
+
+  <h2>3. On-Device Processing &amp; Encryption</h2>
+  <ul>
+    <li><strong>PDF Statements:</strong> Credit card statement PDFs uploaded for import or reconciliation are parsed 100% locally on your device. PDFs and passwords never leave your phone.</li>
+    <li><strong>Encrypted Local Storage:</strong> Offline state and auth tokens are encrypted on-device using AES-256 MMKV storage backed by the system Keystore / Keychain.</li>
+  </ul>
+
+  <h2>4. How We Use &amp; Store Data</h2>
+  <p>Your data is used exclusively to calculate rewards, track caps/milestones, and sync your records across devices using Supabase PostgreSQL protected by Row Level Security (RLS). We never sell your data or share it with advertisers.</p>
+
+  <h2>5. Permissions</h2>
+  <ul>
+    <li><strong>Notification Access (Android, optional):</strong> Detects card spend notifications for your registered cards locally.</li>
+    <li><strong>Notifications (optional):</strong> Delivers local cap, milestone, and fee-waiver alerts.</li>
+    <li><strong>Camera / Photos (optional):</strong> Used only when you choose to upload a profile picture.</li>
+  </ul>
+
+  <h2>6. Account &amp; Data Deletion</h2>
+  <p>You can permanently delete your account and all cloud/local data inside the app via <strong>Profile &rarr; Delete Account &amp; Data</strong>, or see our <a href="./account-deletion.html">Account Deletion Guide</a>.</p>
+</body>
+</html>
